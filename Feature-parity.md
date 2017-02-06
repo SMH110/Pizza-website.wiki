@@ -60,6 +60,7 @@
 - Customer communication (updates & order information)
 - Loyalty discounts
 - Reordering
+
 ## Store facing
 - Refunds / order rejection
 - Confirming orders
