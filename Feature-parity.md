@@ -21,7 +21,7 @@
 # Just Eat
 ## Item selection
 ### Pizzas
-- ❔ The BBQ base is available as an option on the BBQ pizza (which already has it). Is this even desirable?
+- ❌ The BBQ base is available as an option on the BBQ pizza (which already has it). Is this even desirable?
 - Unlimited additional toppings can be added
 - Existing toppings can only be replaced via order notes
 - ❌ Free choice charges for all toppings, even the included ones.
@@ -42,7 +42,7 @@
 # Hungry House
 ## Item selection
 ### Pizzas
-- ❔ The BBQ base is available as an option on the BBQ pizza (which already has it). Is this even desirable?
+- ❌ The BBQ base is available as an option on the BBQ pizza (which already has it). Is this even desirable?
 - Unlimited additional toppings can be added
 - Existing toppings can be replaced via per-item notes
 - ❌ Free choice allows only 5 toppings in total - no additional toppings possible
